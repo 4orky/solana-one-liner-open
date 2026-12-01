@@ -4,17 +4,29 @@
 [![rank](https://make.fun/badge/u-hamsyh-the-solana-one-liner-open-d06f1b73/4orky/solana-one-liner-open/rank.svg)](https://make.fun/bounty/u-hamsyh-the-solana-one-liner-open-d06f1b73/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-solana-one-liner-open-d06f1b73)
 [![reward](https://make.fun/badge/u-hamsyh-the-solana-one-liner-open-d06f1b73/4orky/solana-one-liner-open/reward.svg)](https://make.fun/bounty/u-hamsyh-the-solana-one-liner-open-d06f1b73?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-solana-one-liner-open-d06f1b73)
 
-One line of copy pitching Solana — the network itself, not a coin — to someone who has never used it. The program writes one line to `/output/entry.txt`:
+This repository holds a one-line pitch for Solana aimed at a reader
+who has never touched the network. Running the program writes the
+selected line to `/output/entry.txt`:
 
 > Solana runs thousands of apps on one shared computer that never sleeps: payments, tickets, games and art, each settled in under a second for less than a penny.
 
-Fourteen original candidates were hand-written against the judge's brief and scored on-subject, surprising and specific, tight and repeatable, network-not-coin, and plain reading for outsiders; the winner was then revised once more to cut its two soft words ("a thousand apps" → "thousands of apps", "money" → "payments").
+How the line earned its place: fourteen hand-drafted candidates were
+scored against the published judging brief — subject, spark, snap,
+network focus and outsider clarity, in that order — and the highest
+total won, with length breaking ties. A revision pass then replaced
+the winner's two weakest words: an understated app count became the
+accurate plural, and an abstract noun in the settled-items list
+became a concrete one, raising the total from 45 to 46.
 
-## Run it
+## Running the entry
 
 ```sh
 python3 main.py
 ```
+
+The program re-reads the file it wrote and checks the bytes and the
+SHA-256 digest before printing the line, so a truncated or altered
+entry cannot pass silently.
 
 ---
 
